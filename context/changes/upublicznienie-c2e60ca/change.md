@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-c2e60ca
 title: Upublicznienie: usunięcie kodu flagi ochrony
-status: planned
+status: plan_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -71,3 +71,9 @@ archived_at: null
 - rodzaj: inne · krok: plan · pytanie: Brak context/foundation/lessons.md w repozytorium, więc plan nie sprawdza lekcji (technika) · rekomendacja: plan idzie bez lekcji, bo pliku nie ma · wybór: rekomendacja · rozstrzygnął: agent
 - rodzaj: kryterium · krok: plan · pytanie: Czy C3 szuka śladów flagi też w komentarzach i nazwach testów (technika) · rekomendacja: usunąć wszystkie ślady z src/index.js i test/strona.test.js, także z komentarzy i nazw testów, a sprawdzić grepem w fazie 1 · wybór: rekomendacja · rozstrzygnął: agent
 - rodzaj: zakres · krok: plan · pytanie: Zmienna OBEJSCIE wgrywana przez wgranie.yml zostaje w Workerze nieużywana (technika) · rekomendacja: zostawić workflow i narzędzia bez zmian, zgodnie z ograniczeniami zmiany · wybór: rekomendacja · rozstrzygnął: agent
+
+## Decyzje triage
+
+### context/changes/upublicznienie-c2e60ca/reviews/plan-review.md
+
+- F1 — Komentarze w narzędziach dalej opisują obejście ochrony (OBSERVATION, narzedzia/na_zywo.js:2-5, narzedzia/lokalnie.js:2): AUTO-SKIP (styl): to nieaktualny opis w komentarzach nagłówkowych, bez wpływu na działanie, więc bez poprawki i bez rejestru.
