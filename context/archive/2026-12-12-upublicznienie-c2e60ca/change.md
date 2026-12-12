@@ -1,10 +1,10 @@
 ---
 change_id: upublicznienie-c2e60ca
 title: Upublicznienie: usunięcie kodu flagi ochrony
-status: impl_reviewed
+status: archived
 created: 2026-12-12
 updated: 2026-12-12
-archived_at: null
+archived_at: 2026-12-12T08:14:19Z
 ---
 
 ## Notes
