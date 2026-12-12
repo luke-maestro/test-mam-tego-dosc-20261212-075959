@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-c2e60ca
 title: Upublicznienie: usunięcie kodu flagi ochrony
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -77,3 +77,8 @@ archived_at: null
 ### context/changes/upublicznienie-c2e60ca/reviews/plan-review.md
 
 - F1 — Komentarze w narzędziach dalej opisują obejście ochrony (OBSERVATION, narzedzia/na_zywo.js:2-5, narzedzia/lokalnie.js:2): AUTO-SKIP (styl): to nieaktualny opis w komentarzach nagłówkowych, bez wpływu na działanie, więc bez poprawki i bez rejestru.
+
+### context/changes/upublicznienie-c2e60ca/reviews/impl-review.md
+
+- F1 — CLAUDE.md nadal mówi, że pierwsza publikacja idzie za flagą (WARNING, CLAUDE.md:3): AUTO-FIX (normalne używanie): zdanie opisuje stan sprzed commitu 7175bac, a każdy kolejny krok czyta ten plik jako instrukcję; poprawka poza `## Wdrożenie` · commit 4ee0dca
+- F2 — infrastructure.md opisuje flagę, której już nie ma (OBSERVATION, context/foundation/infrastructure.md:6): AUTO-SKIP (styl): nieaktualny opis w dokumencie fundamentów, bez wpływu na działanie.
