@@ -63,3 +63,6 @@ archived_at: null
 - Najbliżej konfliktu: ochrona pierwszej publikacji, przechodzi, bo test dodaje tylko sprawdzenie i potwierdza 404 bez nagłówka
 - Niezależny przegląd: brak konfliktów
 
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 08:02 · krok: implement · powód: odmowa uprawnień: Bash: S=/tmp/przebieg-rozmowy-_lfydj7f/grupa-1/publikacja-pierwsza/stan/skille-krokow/19ab3b7355e2e971/.claude/skills; python3 $S/goal-implement/scripts/phase_entries.py done lista-treningow 1.1; git add test/strona.test.js context/changes/lista-treningow/plan.md context/changes/l… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
