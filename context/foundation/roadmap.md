@@ -18,7 +18,7 @@ top_blocker: none
 | ID   | Change ID    | Outcome (user can …) | Prerequisites | PRD refs | Status |
 | ---- | ------------ | -------------------- | ------------- | -------- | ------ |
 | S-01 | lista-treningow | Ania widzi listę swoich treningów pod adresem aplikacji | — | US-01 | done |
-| S-02 | upublicznienie-c2e60ca | — | — | — | ready |
+| S-02 | upublicznienie-c2e60ca | — | — | — | done |
 
 ## Baseline
 
@@ -43,7 +43,7 @@ top_blocker: none
 ### S-02: Upublicznienie: usunięcie kodu flagi ochrony i pola ochrona z ## Wdrożenie
 
 - **Change ID:** upublicznienie-c2e60ca
-- **Status:** ready
+- **Status:** done
 - **Outcome:** —
 - **Prerequisites:** —
 - **PRD refs:** —
