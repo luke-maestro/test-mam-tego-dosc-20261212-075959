@@ -102,5 +102,5 @@ Usuwa kod flagi z Workera i przepisuje testy tak, żeby opisywały stronę publi
 
 #### Automated
 
-- [x] 1.1 Cała paczka testów przechodzi (C1: `GET /` 200 z listą bez nagłówków; C2: `/zdrowie` → `ok`, `/wejscie` → 404): `node --test`
-- [x] 1.2 Brak śladów flagi w kodzie i teście (C3): `grep -niE "obejscie|flaga|crypto|hmac|cookie" src/index.js test/strona.test.js` nic nie zwraca (exit 1), a `grep -n "wejscie" src/index.js` nic nie zwraca (exit 1)
+- [x] 1.1 Cała paczka testów przechodzi (C1: `GET /` 200 z listą bez nagłówków; C2: `/zdrowie` → `ok`, `/wejscie` → 404): `node --test` — 70735f5
+- [x] 1.2 Brak śladów flagi w kodzie i teście (C3): `grep -niE "obejscie|flaga|crypto|hmac|cookie" src/index.js test/strona.test.js` nic nie zwraca (exit 1), a `grep -n "wejscie" src/index.js` nic nie zwraca (exit 1) — 70735f5
