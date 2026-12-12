@@ -53,4 +53,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Test odpowiedzi GET / z obejściem i bez
+- [x] 1.1 Test odpowiedzi GET / z obejściem i bez — 40a81c1
