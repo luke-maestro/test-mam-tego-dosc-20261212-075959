@@ -89,6 +89,11 @@ Usuwa kod flagi z Workera i przepisuje testy tak, żeby opisywały stronę publi
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: CLAUDE.md: usunięto z ## Wdrożenie pole „ochrona” (commit 7175bac, przed fazą 1, na zgodę właściciela); plan zakładał brak zmian w tym pliku
+  - **Why**: Zdjęcie pola ochrona zrobiła sesja główna przed implementacją; Phase 1 nie dotyka CLAUDE.md, wpis tylko uzgadnia zakres commitów gałęzi z planem (reguła 6)
+  - **Criteria**: C3
+  - **Files**: `CLAUDE.md`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles. See `references/progress-format.md`.
@@ -97,5 +102,5 @@ Usuwa kod flagi z Workera i przepisuje testy tak, żeby opisywały stronę publi
 
 #### Automated
 
-- [ ] 1.1 Cała paczka testów przechodzi (C1: `GET /` 200 z listą bez nagłówków; C2: `/zdrowie` → `ok`, `/wejscie` → 404): `node --test`
-- [ ] 1.2 Brak śladów flagi w kodzie i teście (C3): `grep -niE "obejscie|flaga|crypto|hmac|cookie" src/index.js test/strona.test.js` nic nie zwraca (exit 1), a `grep -n "wejscie" src/index.js` nic nie zwraca (exit 1)
+- [x] 1.1 Cała paczka testów przechodzi (C1: `GET /` 200 z listą bez nagłówków; C2: `/zdrowie` → `ok`, `/wejscie` → 404): `node --test`
+- [x] 1.2 Brak śladów flagi w kodzie i teście (C3): `grep -niE "obejscie|flaga|crypto|hmac|cookie" src/index.js test/strona.test.js` nic nie zwraca (exit 1), a `grep -n "wejscie" src/index.js` nic nie zwraca (exit 1)
