@@ -1,0 +1,5 @@
+# Koszty kroków: upublicznienie-c2e60ca
+
+| Krok | Sesja | Początek | Czas (s) | Model | Wejście | Wyjście | Odczyt cache | Zapis cache | Największy kontekst | Koszt USD | Czas modelu (s) | Czas narzędzi (s) | Testy | Pełne testy | Czas testów (s) | Pierwszy kontekst | Obroty | Pomocnicy | Poziom |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| research | 802899c1-e750-4b7b-b59c-5621df535614 | 2026-12-12T08:07:02+00:00 | 37 | claude-sonnet-5-5 | 14 | 4675 | 160520 | 19466 | 29013 | 0.1407 | 35 | 1 | 0 | 0 | 0 | 18631 | 13 | 0 | medium |
